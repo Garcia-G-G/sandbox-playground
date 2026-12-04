@@ -1,0 +1,11 @@
+{
+  "kind": "api",
+  "start": "PORT=3100 npm start",
+  "port": 3100,
+  "ready": { "path": "/health", "timeoutS": 60 },
+  "test": "npm test",
+  "seed": "",
+  "services": [],
+  "pages": [],
+  "darkMode": false
+}
